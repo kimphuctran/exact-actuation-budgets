@@ -1,0 +1,5 @@
+# Recorded interpreter: Python 3.12.16.
+# A C99 compiler and TeX toolchain are external dependencies, not pip packages.
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
