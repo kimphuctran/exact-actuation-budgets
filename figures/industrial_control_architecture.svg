@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900" role="img" aria-labelledby="title desc">
+<title id="title">Industrial Control with Exact Actuation Budgets</title>
+<desc id="desc">Offline feasibility and shared-capacity design parameterise online command selection. An AI or conventional controller proposes a command. Interval-state validation, coupled command constraints, fixed-iteration projection and final quantised-command verification precede actuation. Failed information or command checks inhibit a new command and request plant-specific fault handling. Plant measurements close the feedback loop.</desc>
+<defs>
+<marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#275EAE"/></marker>
+<marker id="tealArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#007F86"/></marker>
+<marker id="redArrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#AA4545"/></marker>
+<marker id="amberArrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#B57717"/></marker>
+</defs>
+
+<rect x="0" y="0" width="1800" height="900" rx="0" fill="#F4F7FB" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1800" height="130" rx="0" fill="#10243A" stroke="none" stroke-width="1"/>
+<rect x="64" y="29" width="6" height="66" rx="3" fill="#36C1C1" stroke="none" stroke-width="1"/>
+<text x="91" y="66" font-family="DejaVu Sans, Arial, sans-serif" font-size="39" font-weight="700" text-anchor="start" fill="#FFFFFF">Industrial Control with Exact Actuation Budgets</text>
+<text x="91" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#D6E4F2">Plan shared capacity, constrain control proposals and check the command before actuation.</text>
+<text x="1736" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#C6DAEC" letter-spacing="1">KIM PHUC TRAN</text>
+<text x="1736" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#A9C3DA">Control &amp; optimisation</text>
+<rect x="40" y="150" width="1720" height="165" rx="18" fill="#EAF1F9" stroke="#D3DFED" stroke-width="1"/>
+<text x="64" y="181" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#275EAE" letter-spacing="1.5">OFFLINE DESIGN</text>
+<circle cx="81" cy="215" r="17" fill="#275EAE" stroke="none" stroke-width="1"/>
+<text x="81" y="221" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="109" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#10243A">Model and operating limits</text>
+<text x="109" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Dynamics, disturbance bounds and state bounds</text>
+<text x="109" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Sensor accuracy and actuator limits</text>
+<text x="109" y="298" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Required componentwise decay</text>
+<circle cx="667" cy="215" r="17" fill="#275EAE" stroke="none" stroke-width="1"/>
+<text x="667" y="221" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="695" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#10243A">Feasibility and capacity certificate</text>
+<text x="695" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Check common-command feasibility</text>
+<text x="695" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Compute the exact shared budget P*</text>
+<text x="695" y="298" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">or a certified upper bound</text>
+<circle cx="1253" cy="215" r="17" fill="#275EAE" stroke="none" stroke-width="1"/>
+<text x="1253" y="221" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="1281" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#10243A">Admitted control parameters</text>
+<text x="1281" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Budget, actuator caps and information limits</text>
+<text x="1281" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Projection iteration count K</text>
+<text x="1281" y="298" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.4" font-weight="400" text-anchor="start" fill="#52657A">Arithmetic and quantisation margins</text>
+<path d="M 580 251 L 624 251" fill="none" stroke="#275EAE" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<path d="M 1167 251 L 1210 251" fill="none" stroke="#275EAE" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<rect x="40" y="338" width="1720" height="422" rx="18" fill="#FFFFFF" stroke="#D3DFED" stroke-width="1"/>
+<text x="64" y="371" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#007F86" letter-spacing="1.5">ONLINE COMMAND SELECTION</text>
+<path d="M 1490 315 L 1490 338" fill="none" stroke="#275EAE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<text x="1510" y="332" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="400" text-anchor="start" fill="#52657A">Admitted parameters</text>
+<rect x="754" y="390" width="285" height="53" rx="12" fill="#FFF5E1" stroke="#E3C47B" stroke-width="1.3"/>
+<text x="896.5" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle" fill="#80520E">AI or conventional controller</text>
+<text x="896.5" y="433" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#97651E">Proposed command</text>
+<path d="M 896.5 443 L 896.5 457" fill="none" stroke="#B57717" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#amberArrow)"/>
+<rect x="64" y="458" width="285" height="173" rx="13" fill="#F9FBFE" stroke="#BFD0E2" stroke-width="1.6"/>
+<text x="84" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" fill="#275EAE" letter-spacing="1">01  STATE</text>
+<text x="84" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">Validate state</text>
+<text x="84" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">information</text>
+<text x="84" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Intersect the interval box</text>
+<text x="84" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">with the declared state set.</text>
+<text x="84" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Check information validity.</text>
+<rect x="409" y="458" width="285" height="173" rx="13" fill="#F9FBFE" stroke="#BFD0E2" stroke-width="1.6"/>
+<text x="429" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" fill="#275EAE" letter-spacing="1">02  CONSTRAINTS</text>
+<text x="429" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">Construct admissible</text>
+<text x="429" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">commands</text>
+<text x="429" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Componentwise decay</text>
+<text x="429" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Individual actuator caps</text>
+<text x="429" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Coupled-state constraints</text>
+<rect x="754" y="458" width="285" height="173" rx="13" fill="#EAF7F6" stroke="#007F86" stroke-width="1.6"/>
+<text x="774" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" fill="#007F86" letter-spacing="1">03  PROJECTION</text>
+<text x="774" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">Fixed-K projection</text>
+<text x="774" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Shared actuation budget</text>
+<text x="774" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Optional regularisation to</text>
+<text x="774" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">minimum-magnitude command</text>
+<rect x="1099" y="458" width="285" height="173" rx="13" fill="#F9FBFE" stroke="#BFD0E2" stroke-width="1.6"/>
+<text x="1119" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" fill="#275EAE" letter-spacing="1">04  VALIDATION</text>
+<text x="1119" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">Quantise and verify</text>
+<text x="1119" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Check final command values</text>
+<text x="1119" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">against all interval, cap</text>
+<text x="1119" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">and resource conditions.</text>
+<rect x="1444" y="458" width="292" height="173" rx="13" fill="#F9FBFE" stroke="#BFD0E2" stroke-width="1.6"/>
+<text x="1464" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" fill="#275EAE" letter-spacing="1">05  ACTUATION</text>
+<text x="1464" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="20.5" font-weight="700" text-anchor="start" fill="#10243A">Commit to actuators</text>
+<text x="1464" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Apply the validated vector.</text>
+<text x="1464" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Preserve checked output values.</text>
+<text x="1464" y="609" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.3" font-weight="400" text-anchor="start" fill="#52657A">Measure plant response.</text>
+<path d="M 355 546 L 402 546" fill="none" stroke="#275EAE" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<path d="M 700 546 L 747 546" fill="none" stroke="#275EAE" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<path d="M 1045 546 L 1092 546" fill="none" stroke="#275EAE" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<path d="M 1390 546 L 1437 546" fill="none" stroke="#275EAE" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+<path d="M 290 631 L 290 679 L 1099 679" fill="none" stroke="#AA4545" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#redArrow)"/>
+<path d="M 1240 631 L 1240 653" fill="none" stroke="#AA4545" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#redArrow)"/>
+<rect x="1099" y="653" width="637" height="60" rx="10" fill="#FFF1F1" stroke="#E6B7B7" stroke-width="1.2"/>
+<text x="1118" y="677" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#AA4545">Invalid information or no validated command</text>
+<text x="1118" y="701" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#AA4545">Inhibit new command; request plant-specific fault handling.</text>
+<text x="455" y="665" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" fill="#AA4545">Information check fails</text>
+<text x="1260" y="647" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" fill="#AA4545">Command check fails</text>
+<path d="M 1736 546 L 1748 546 L 1748 738 L 150 738 L 150 631" fill="none" stroke="#007F86" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tealArrow)"/>
+<rect x="701" y="724" width="319" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="860.5" y="742" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="500" text-anchor="middle" fill="#007F86">Measured state feedback</text>
+<rect x="64" y="782" width="502" height="43" rx="10" fill="#FFFFFF" stroke="#DCE5EF" stroke-width="1"/>
+<rect x="650" y="782" width="502" height="43" rx="10" fill="#FFFFFF" stroke="#DCE5EF" stroke-width="1"/>
+<rect x="1236" y="782" width="500" height="43" rx="10" fill="#FFFFFF" stroke="#DCE5EF" stroke-width="1"/>
+<circle cx="89" cy="803" r="5" fill="#007F86" stroke="none" stroke-width="1"/>
+<text x="105" y="810" font-family="DejaVu Sans, Arial, sans-serif" font-size="18.3" font-weight="600" text-anchor="start" fill="#10243A">Explicit capacity planning</text>
+<circle cx="675" cy="803" r="5" fill="#007F86" stroke="none" stroke-width="1"/>
+<text x="691" y="810" font-family="DejaVu Sans, Arial, sans-serif" font-size="18.3" font-weight="600" text-anchor="start" fill="#10243A">Controlled influence of AI proposals</text>
+<circle cx="1261" cy="803" r="5" fill="#007F86" stroke="none" stroke-width="1"/>
+<text x="1277" y="810" font-family="DejaVu Sans, Arial, sans-serif" font-size="18.3" font-weight="600" text-anchor="start" fill="#10243A">Final-command checks</text>
+<text x="64" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" fill="#52657A">Scope: coupled linear plants with interval state information and diagonal actuation.</text>
+<text x="64" y="879" font-family="DejaVu Sans, Arial, sans-serif" font-size="16.5" font-weight="400" text-anchor="start" fill="#52657A">C candidate generator  •  Python verification reference  •  Structured Text integration sketch</text>
+<text x="1736" y="878" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.3" font-weight="500" text-anchor="end" fill="#275EAE">github.com/kimphuctran/exact-actuation-budgets</text>
+</svg>
