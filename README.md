@@ -4,6 +4,10 @@
 
 Research code for budget-aware industrial control, projection, contract checks and offline closed-loop simulations.
 
+**Related manuscript**
+
+Kim Phuc Tran. *Exact actuation budgets for componentwise decay under interval state information*.
+
 ## Results dashboard
 
 [Open the offline dashboard](docs/results-dashboard.html) after cloning or downloading the repository. The report runs in a local browser without a server.

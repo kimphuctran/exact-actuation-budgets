@@ -4,6 +4,10 @@
 
 Le code étudie la commande industrielle sous contrainte de budget, la projection, la vérification des contrats et les simulations hors ligne en boucle fermée.
 
+**Manuscrit associé**
+
+Kim Phuc Tran. *Exact actuation budgets for componentwise decay under interval state information*.
+
 ## Tableau de bord des résultats
 
 Après avoir téléchargé ou cloné le dépôt, ouvrez le [tableau de bord](docs/results-dashboard.html) dans votre navigateur. Il fonctionne hors ligne. Sélectionnez **Français** dans le menu en haut de la page.

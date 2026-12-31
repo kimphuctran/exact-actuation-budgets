@@ -4,6 +4,10 @@
 
 Mã nghiên cứu điều khiển công nghiệp có giới hạn ngân sách, phép chiếu, kiểm tra hợp đồng và mô phỏng vòng kín ngoại tuyến.
 
+**Bản thảo liên quan**
+
+Kim Phuc Tran. *Exact actuation budgets for componentwise decay under interval state information*.
+
 ## Bảng kết quả
 
 Sau khi tải hoặc sao chép kho mã, mở [bảng kết quả](docs/results-dashboard.html) trong trình duyệt. Trang hoạt động ngoại tuyến. Chọn **Tiếng Việt** trong trình đơn ở đầu trang.

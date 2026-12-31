@@ -4,6 +4,10 @@
 
 De code onderzoekt industriële regeling met een beperkt budget, projectie, contractcontrole en offlinesimulaties met gesloten regelkring.
 
+**Bijbehorend manuscript**
+
+Kim Phuc Tran. *Exact actuation budgets for componentwise decay under interval state information*.
+
 ## Resultatendashboard
 
 Download of kloon de repository en open het [dashboard](docs/results-dashboard.html) in een browser. Het werkt offline. Kies **Nederlands** in het menu bovenaan.
