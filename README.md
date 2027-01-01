@@ -8,6 +8,10 @@ Research code for budget-aware industrial control, projection, contract checks a
 
 Kim Phuc Tran. *Exact actuation budgets for componentwise decay under interval state information*.
 
+## Project history
+
+My research in 2016–2023 led me to ask how much control effort a system needs when measurements are imprecise. In 2026–2027, I returned to that question and shared the projection code and closed-loop simulations here. — Kim Phuc Tran
+
 ## Results dashboard
 
 [Open the offline dashboard](docs/results-dashboard.html) after cloning or downloading the repository. The report runs in a local browser without a server.
